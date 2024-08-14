@@ -11,6 +11,6 @@
 - **Gemini 1.5 Pro** Input: $3.5(<128K) $7.0(>128K) / 1M  Output: $10.5(<128K) $21.0(>128K) / 1M
 - **Gemini 1.5 Flash** Input: $0.075(<128K) $0.15(>128K) / 1M  Output: $0.3(<128K) $0.6(>128K) / 1M
 - **Claude 3 Haiku** Input: $0.25 / 1M Output: $1.25 / 1M
-gemini免费限制：
-- Flash：15 RPM (requests per minute) 1 million TPM (tokens per minute) 1,500 RPD (requests per day)
-- Pro：2 RPM (requests per minute) 32,000 TPM (tokens per minute) 50 RPD (requests per day)
+- **gemini免费限制：**
+  - Flash：15 RPM (requests per minute) 1 million TPM (tokens per minute) 1,500 RPD (requests per day)
+  - Pro：2 RPM (requests per minute) 32,000 TPM (tokens per minute) 50 RPD (requests per day)
